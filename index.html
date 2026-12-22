@@ -8,14 +8,20 @@
 <meta name="author" content="Amit Pratap Singh">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#FDF6F0">
-<link rel="canonical" href="https://github.com/amitpratap112802-code">
+<link rel="canonical" href="https://amitpratap112802-code.github.io/main-portfolio-v2/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Amit Pratap Singh — Frontend Developer &amp; Founder, WBC">
 <meta property="og:description" content="Frontend developer (JavaScript, HTML, CSS, AI tools; React currently learning), BCA final-year student at Axis Colleges, Kanpur, and founder of WBC — Web Builders Community.">
 <meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://amitpratap112802-code.github.io/main-portfolio-v2/">
+<meta property="og:site_name" content="Amit Pratap Singh">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:url" content="https://amitpratap112802-code.github.io/main-portfolio-v2/">
 <meta name="twitter:title" content="Amit Pratap Singh — Frontend Developer">
 <meta name="twitter:description" content="JavaScript, HTML, CSS and AI tools. React currently learning. Founder, WBC — Web Builders Community.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Amit Pratap Singh","jobTitle":"Frontend Developer","email":"mailto:amitpratap112802@gmail.com","url":"https://amitpratap112802-code.github.io/main-portfolio-v2/","address":{"@type":"PostalAddress","addressLocality":"Kanpur","addressCountry":"IN"},"knowsAbout":["JavaScript","HTML","CSS","AI tools","React (currently learning)"],"sameAs":["https://github.com/amitpratap112802-code","https://www.linkedin.com/in/amit-pratap-singh47/"]}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23BE123C'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' fill='%23FDF6F0' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <script>
 (function(){try{var t=localStorage.getItem('aps-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;else if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark';}catch(e){}})();
@@ -35,7 +41,7 @@ html[data-theme="dark"]{
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased;transition:background .35s,color .35s}
+body{margin:0;text-rendering:optimizeLegibility;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased;transition:background .35s,color .35s}
 ::selection{background:var(--crimson);color:#fff}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--crimson);outline-offset:3px;border-radius:4px}
@@ -49,21 +55,23 @@ header{position:sticky;top:0;z-index:50;background:var(--cream);background:color
 .logo-mark{width:40px;height:40px;border-radius:11px;background:var(--crimson);color:#FDF6F0;display:grid;place-items:center;font-family:var(--serif);font-size:1.25rem;flex:none}
 .logo small{display:block;font-weight:600;color:var(--muted);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase}
 .nav-links{display:flex;gap:1.6rem;align-items:center;font-size:.92rem;font-weight:600}
-.nav-links a{text-decoration:none;color:var(--muted)}
+.nav-links a{text-decoration:none;color:var(--muted);padding:.55rem .1rem}
 .nav-links a:hover{color:var(--crimson)}
-.toggle{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.5rem 1rem;font:inherit;font-size:.85rem;font-weight:700;cursor:pointer;display:inline-flex;gap:.45rem;align-items:center}
+.toggle{min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.5rem 1rem;font:inherit;font-size:.85rem;font-weight:700;cursor:pointer;display:inline-flex;gap:.45rem;align-items:center}
 .toggle:hover{border-color:var(--crimson);color:var(--crimson)}
 /* hero */
 .hero{padding:5.5rem 0 4.5rem;position:relative;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:auto -12% -55% auto;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(190,18,60,.20),transparent 65%);pointer-events:none}
 .eyebrow{display:inline-flex;align-items:center;gap:.55rem;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.38rem .95rem;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--crimson)}
-.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--crimson);display:block}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--crimson);display:block;flex:none}
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
 h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.9rem,7.2vw,5.6rem);line-height:1.02;letter-spacing:-.02em;margin:1.4rem 0 1.1rem;max-width:13ch}
 h1 em{font-style:italic;color:var(--crimson)}
 .lede{font-size:clamp(1.05rem,2vw,1.28rem);color:var(--muted);max-width:62ch;margin:0 0 2rem}
 .lede strong{color:var(--ink)}
 .cta-row{display:flex;flex-wrap:wrap;gap:.85rem;align-items:center}
-.btn{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;font-weight:700;border-radius:999px;padding:.9rem 1.7rem;border:1px solid var(--crimson);transition:transform .2s,background .2s,color .2s}
+.btn{display:inline-flex;min-height:48px;justify-content:center;text-align:center;overflow-wrap:anywhere;align-items:center;gap:.5rem;text-decoration:none;font-weight:700;border-radius:999px;padding:.9rem 1.7rem;border:1px solid var(--crimson);transition:transform .2s,background .2s,color .2s}
 .btn.primary{background:var(--crimson);color:#fff}
 .btn.primary:hover{background:var(--crimson-dark);transform:translateY(-2px)}
 .btn.ghost{background:transparent;color:var(--crimson)}
@@ -71,7 +79,8 @@ h1 em{font-style:italic;color:var(--crimson)}
 .hero-meta{display:flex;flex-wrap:wrap;gap:.6rem 2rem;margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
 .hero-meta b{color:var(--ink)}
 /* sections */
-section{padding:4.5rem 0}
+section{padding:4.5rem 0;scroll-margin-top:84px}
+#top{scroll-margin-top:84px}
 .sec-head{display:flex;align-items:baseline;gap:1.1rem;margin-bottom:2.2rem}
 .sec-num{font-family:var(--serif);font-style:italic;color:var(--crimson);font-size:1.1rem}
 h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4.5vw,3.1rem);line-height:1.1;margin:0;letter-spacing:-.01em}
@@ -82,7 +91,7 @@ h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4.5vw,3.1rem);l
 .fact-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:1.6rem;box-shadow:var(--shadow)}
 .fact-card h3{margin:0 0 1rem;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--crimson)}
 .fact{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-top:1px solid var(--line);font-size:.94rem}
-.fact span{color:var(--muted)} .fact b{text-align:right}
+.fact span{color:var(--muted);flex:none} .fact b{text-align:right;overflow-wrap:anywhere}
 /* skills */
 .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
 .skill{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:1.7rem;transition:transform .25s,border-color .25s}
@@ -100,11 +109,11 @@ h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4.5vw,3.1rem);l
 .project.featured{grid-column:1/-1;background:linear-gradient(135deg,var(--card),var(--cream2));border-color:var(--crimson)}
 .p-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1rem}
 .p-kind{font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--crimson)}
-.p-num{font-family:var(--serif);font-style:italic;color:var(--muted)}
+.p-num{font-family:var(--serif);font-style:italic;color:var(--muted);white-space:nowrap;flex:none}
 .project h3{font-family:var(--serif);font-weight:500;font-size:1.65rem;line-height:1.2;margin:0 0 .7rem}
 .project p{color:var(--muted);margin:0 0 1.2rem}
 .project .tags{margin-top:auto;padding-top:.4rem}
-.p-link{margin-top:1.3rem;font-weight:800;color:var(--crimson);text-decoration:none;display:inline-flex;gap:.4rem;align-items:center}
+.p-link{margin-top:1.3rem;padding:.35rem 0;font-weight:800;color:var(--crimson);text-decoration:none;display:inline-flex;gap:.4rem;align-items:center}
 .p-link:hover{text-decoration:underline;text-underline-offset:4px}
 .p-note{margin-top:1.3rem;font-size:.9rem;color:var(--muted);font-style:italic}
 /* services + wbc */
@@ -113,6 +122,7 @@ h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4.5vw,3.1rem);l
 .service h3{font-family:var(--serif);font-weight:500;font-size:1.35rem;margin:0 0 .6rem}
 .service p{color:var(--muted);margin:0 0 1rem;font-size:.96rem}
 .service ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.93rem}
+.service li+li{margin-top:.35rem}
 .wbc{background:var(--ink);color:var(--cream);border-radius:28px;padding:clamp(2rem,5vw,3.6rem);position:relative;overflow:hidden}
 html[data-theme="dark"] .wbc{background:#FDF6F0;color:#211418}
 .wbc::after{content:"WBC";position:absolute;right:-.15em;bottom:-.38em;font-family:var(--serif);font-style:italic;font-size:11rem;line-height:1;opacity:.10;pointer-events:none}
@@ -131,12 +141,15 @@ html[data-theme="dark"] .mentors span{border-color:rgba(33,20,24,.35)}
 .contact .cta-row{justify-content:center}
 footer{border-top:1px solid var(--line);padding:1.8rem 0;color:var(--muted);font-size:.9rem}
 .foot{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;align-items:center}
-footer a{color:var(--muted);text-decoration:none;font-weight:600}
+footer a{color:var(--muted);text-decoration:none;font-weight:600;display:inline-block;padding:.35rem 0}
 footer a:hover{color:var(--crimson)}
 /* reveal */
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
 @media (max-width:560px){
+  .eyebrow{font-size:.7rem;letter-spacing:.08em;padding:.38rem .8rem}
+  .btn{padding:.85rem 1.3rem}
+  .project{padding:1.6rem}
   .logo{font-size:.92rem;white-space:nowrap}
   .logo small{display:none}
   .logo-mark{width:34px;height:34px}
@@ -151,6 +164,15 @@ footer a:hover{color:var(--crimson)}
   .hero{padding:3.6rem 0 3rem}
   section{padding:3.2rem 0}
   .wbc::after{font-size:7rem}
+}
+@media print{
+  header,.toggle,.cta-row{display:none}
+  body{background:#fff;color:#000}
+  section,.hero{padding:1.5rem 0}
+  .reveal{opacity:1;transform:none}
+}
+@media (forced-colors:active){
+  .btn,.tag,.skill,.project,.service,.fact-card{border:1px solid CanvasText}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -177,7 +199,7 @@ footer a:hover{color:var(--crimson)}
   </div>
 </header>
 
-<main id="main">
+<main id="main" tabindex="-1">
   <div class="wrap hero" id="top">
     <span class="eyebrow"><i aria-hidden="true"></i> Kanpur, India · Open to frontend work</span>
     <h1>Building for the web, <em>learning in public.</em></h1>
@@ -195,7 +217,7 @@ footer a:hover{color:var(--crimson)}
   </div>
 
   <section id="about"><div class="wrap reveal">
-    <div class="sec-head"><span class="sec-num">01</span><h2>About</h2></div>
+    <div class="sec-head"><span class="sec-num" aria-hidden="true">01</span><h2>About</h2></div>
     <div class="about-grid">
       <div>
         <p>I build websites the way I believe they should be learned — <strong>by actually building them</strong>. My core work is frontend development with JavaScript, HTML and CSS, using AI tools as part of a practical, project-first workflow.</p>
@@ -214,7 +236,7 @@ footer a:hover{color:var(--crimson)}
   </div></section>
 
   <section id="skills"><div class="wrap reveal">
-    <div class="sec-head"><span class="sec-num">02</span><h2>Skills</h2></div>
+    <div class="sec-head"><span class="sec-num" aria-hidden="true">02</span><h2>Skills</h2></div>
     <div class="skills">
       <article class="skill"><div class="icon" aria-hidden="true">Aa</div><h3>Frontend</h3>
         <p>Responsive, accessible interfaces built with clean structure and careful styling — the foundation of every project here.</p>
@@ -232,10 +254,10 @@ footer a:hover{color:var(--crimson)}
   </div></section>
 
   <section id="projects"><div class="wrap">
-    <div class="sec-head reveal"><span class="sec-num">03</span><h2>Featured projects</h2></div>
+    <div class="sec-head reveal"><span class="sec-num" aria-hidden="true">03</span><h2>Featured projects</h2></div>
     <div class="projects">
       <article class="project featured reveal">
-        <div class="p-top"><span class="p-kind">Flagship · AI learning platform</span><span class="p-num">No. 01</span></div>
+        <div class="p-top"><span class="p-kind">Flagship · AI learning platform</span><span class="p-num" aria-hidden="true">No. 01</span></div>
         <h3>WBC — THE WEB THAT THINKS</h3>
         <p>An AI-mentor learning platform for web development. Instead of video lessons, each learner builds real pages step by step with an AI mentor for HTML, CSS, JavaScript, GitHub, prompt engineering and portfolio building. Built as a full-stack product with authentication, tracks and progress.</p>
         <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Supabase</span><span class="tag">AI mentors</span></div>
@@ -243,49 +265,49 @@ footer a:hover{color:var(--crimson)}
       </article>
 
       <article class="project reveal">
-        <div class="p-top"><span class="p-kind">PHP · Chat app</span><span class="p-num">No. 02</span></div>
+        <div class="p-top"><span class="p-kind">PHP · Chat app</span><span class="p-num" aria-hidden="true">No. 02</span></div>
         <h3>WHISPER — PHP Chat</h3>
         <p>A real-time-feel chat application built with PHP, SQLite/PDO and AJAX — accounts, conversations and live message updates without a heavy framework.</p>
         <div class="tags"><span class="tag">PHP</span><span class="tag">SQLite</span><span class="tag">PDO</span><span class="tag">AJAX</span></div>
-        <a class="p-link" href="https://github.com/amitpratap112802-code/whisper-php-chat" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+        <a class="p-link" href="https://github.com/amitpratap112802-code/whisper-php-chat" target="_blank" rel="noopener noreferrer" aria-label="View this project on GitHub (opens in new tab)">View on GitHub →</a>
       </article>
 
       <article class="project reveal">
-        <div class="p-top"><span class="p-kind">PHP · Social app</span><span class="p-num">No. 03</span></div>
+        <div class="p-top"><span class="p-kind">PHP · Social app</span><span class="p-num" aria-hidden="true">No. 03</span></div>
         <h3>Instagram Clone — PHP</h3>
         <p>A social-media clone built in PHP to understand how feeds, posts, profiles and follows actually work under the hood.</p>
         <div class="tags"><span class="tag">PHP</span><span class="tag">Posts &amp; profiles</span><span class="tag">Auth</span></div>
-        <a class="p-link" href="https://github.com/amitpratap112802-code/instagram-clone-php" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+        <a class="p-link" href="https://github.com/amitpratap112802-code/instagram-clone-php" target="_blank" rel="noopener noreferrer" aria-label="View this project on GitHub (opens in new tab)">View on GitHub →</a>
       </article>
 
       <article class="project reveal">
-        <div class="p-top"><span class="p-kind">Laravel · Dashboard</span><span class="p-num">No. 04</span></div>
+        <div class="p-top"><span class="p-kind">Laravel · Dashboard</span><span class="p-num" aria-hidden="true">No. 04</span></div>
         <h3>Laravel Dashboard</h3>
         <p>A Laravel frontend dashboard exploring routing, Blade views and a clean admin-style interface.</p>
         <div class="tags"><span class="tag">Laravel</span><span class="tag">Blade</span><span class="tag">PHP</span></div>
-        <a class="p-link" href="https://github.com/amitpratap112802-code/laravel-frontend-demo" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+        <a class="p-link" href="https://github.com/amitpratap112802-code/laravel-frontend-demo" target="_blank" rel="noopener noreferrer" aria-label="View this project on GitHub (opens in new tab)">View on GitHub →</a>
       </article>
 
       <article class="project reveal">
-        <div class="p-top"><span class="p-kind">Laravel · E-commerce</span><span class="p-num">No. 05</span></div>
+        <div class="p-top"><span class="p-kind">Laravel · E-commerce</span><span class="p-num" aria-hidden="true">No. 05</span></div>
         <h3>AP Store — Laravel E-commerce</h3>
         <p>An e-commerce store built with Laravel — product catalogue, cart flow and the structure of a real online shop.</p>
         <div class="tags"><span class="tag">Laravel</span><span class="tag">E-commerce</span><span class="tag">PHP</span></div>
-        <a class="p-link" href="https://github.com/amitpratap112802-code/laravel-ecommerce" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+        <a class="p-link" href="https://github.com/amitpratap112802-code/laravel-ecommerce" target="_blank" rel="noopener noreferrer" aria-label="View this project on GitHub (opens in new tab)">View on GitHub →</a>
       </article>
 
       <article class="project reveal">
-        <div class="p-top"><span class="p-kind">Frontend · Product page</span><span class="p-num">No. 06</span></div>
+        <div class="p-top"><span class="p-kind">Frontend · Product page</span><span class="p-num" aria-hidden="true">No. 06</span></div>
         <h3>Microsoft Mouse — Product Showcase</h3>
         <p>A polished product-showcase page for a Microsoft mouse, focused on layout, typography and visual presentation.</p>
         <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
-        <a class="p-link" href="https://github.com/amitpratap112802-code" target="_blank" rel="noopener noreferrer">See it on my GitHub →</a>
+        <a class="p-link" href="https://github.com/amitpratap112802-code" target="_blank" rel="noopener noreferrer" aria-label="See it on my GitHub profile (opens in new tab)">See it on my GitHub →</a>
       </article>
     </div>
   </div></section>
 
   <section id="services"><div class="wrap reveal">
-    <div class="sec-head"><span class="sec-num">04</span><h2>Services</h2></div>
+    <div class="sec-head"><span class="sec-num" aria-hidden="true">04</span><h2>Services</h2></div>
     <div class="services">
       <article class="service"><h3>Landing pages</h3><p>A focused single page that presents your offer clearly and turns visitors into enquiries.</p>
         <ul><li>Responsive, fast-loading build</li><li>Clear call-to-action</li><li>Contact / enquiry flow</li></ul></article>
@@ -315,15 +337,15 @@ footer a:hover{color:var(--crimson)}
     <p>Tell me what you need — a landing page, a business website, or frontend help. I reply personally, and I’m happy to share the WBC platform link on request.</p>
     <div class="cta-row">
       <a class="btn primary" href="mailto:amitpratap112802@gmail.com">amitpratap112802@gmail.com</a>
-      <a class="btn ghost" href="https://github.com/amitpratap112802-code" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-      <a class="btn ghost" href="https://www.linkedin.com/in/amit-pratap-singh47/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      <a class="btn ghost" href="https://github.com/amitpratap112802-code" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in new tab)">GitHub ↗</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/amit-pratap-singh47/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in new tab)">LinkedIn ↗</a>
     </div>
   </div></section>
 </main>
 
 <footer><div class="wrap foot">
   <span>© <span id="year">2026</span> Amit Pratap Singh · Kanpur, India</span>
-  <span><a href="mailto:amitpratap112802@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://github.com/amitpratap112802-code" target="_blank" rel="noopener noreferrer">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/amit-pratap-singh47/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+  <span><a href="mailto:amitpratap112802@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://github.com/amitpratap112802-code" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in new tab)">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/amit-pratap-singh47/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in new tab)">LinkedIn</a></span>
 </div></footer>
 
 <script>
